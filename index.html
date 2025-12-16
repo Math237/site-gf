@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz dia dos namorados</title> 
+    <link rel="stylesheet" href="css/video.css">
+    <link rel="stylesheet" href="css/style.css">
+    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Emilys+Candy&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <div class="videogf">
+        <video autoplay loop class="background-video" id="video">
+            <source src="video/videogf.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <script>
+        const video = document.getElementById('video');
+        video.addEventListener('click', () => {
+            video.muted = false;
+            video.play();
+        });
+    </script>
+
+
+
+    <div class="textinho">
+        <h1>Memories</h1>
+    </div>
+
+    <div class="album">
+        <div class="imagem-container">
+            <a href="maonamoro.html"><img src="imagens/maonamoro.png"></a>
+        </div>
+        <div class="imagem-containerrr">
+            <a href="presente.html"><img src="imagens/presente.png"></a>
+        </div>    
+        <div class="imagem-containerrrr">
+            <a href="colopraia.html"><img src="imagens/colopraia.png"></a>
+        </div>    
+    </div>
+
+
+     <div class="album">
+        <div class="imagem-containerrrrr">
+            <a href="touca.html"> <img src="imagens/escola.jpg"></a>
+        </div>
+        <div class="imagem-containerrrrrr">
+            <a href="maonamoro.html"><img src="imagens/touca.png"></a>
+        </div>
+        <div class="imagem-containerr">
+            <a href="make.html"> <img src="imagens/make.jpg"></a>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+
+
+.textinho {
+    color: #ffdee5;
+    font-family: "Emilys Candy", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+.textinho2 {
+    color: #ffdee5;
+    font-family: "Emilys Candy", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+
+.album {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    width: 200px; 
+    height: 250px; 
+    margin-top: 30px;
+}
+
+.imagem-container {
+    padding: 20px; /* Adiciona espaço ao redor sem afetar a imagem */
+}
+
+.imagem-container img {
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+    margin-top: 30px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0px 0px 9px 1px rgb(253, 253, 253);
+}
+
+.imagem-container img:hover {
+    transform: scale(1.2);
+    box-shadow: 0px 0px 9px 1px rgba(115, 28, 255, 0.808);
+}
+
+
+/*  2R  */
+
+
+.imagem-containerr {
+    padding: 20px; /* Adiciona espaço ao redor sem afetar a imagem */
+}
+
+.imagem-containerr img {
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+    margin-top: 30px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0px 0px 9px 1px rgb(253, 253, 253);
+}
+
+.imagem-containerr img:hover {
+    transform: scale(1.2);
+    box-shadow: 0px 0px 9px 1px rgb(111, 238, 255);
+}
+
+
+/*  3R  */
+
+
+.imagem-containerrr {
+    padding: 20px; /* Adiciona espaço ao redor sem afetar a imagem */
+}
+
+.imagem-containerrr img {
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+    margin-top: 30px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0px 0px 9px 1px rgb(253, 253, 253);
+}
+
+.imagem-containerrr img:hover {
+    transform: scale(1.2);
+    box-shadow: 0px 0px 9px 1px rgb(255, 0, 0);
+}
+
+
+/*  4R  */
+
+
+.imagem-containerrrr {
+    padding: 20px; /* Adiciona espaço ao redor sem afetar a imagem */
+}
+
+.imagem-containerrrr img {
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+    margin-top: 30px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0px 0px 9px 1px rgb(253, 253, 253);
+}
+
+.imagem-containerrrr img:hover {
+    transform: scale(1.2);
+    box-shadow: 0px 0px 9px 1px rgb(255, 230, 0);
+}
+
+
+/*  5R  */
+
+
+.imagem-containerrrrr {
+    padding: 20px; /* Adiciona espaço ao redor sem afetar a imagem */
+}
+
+.imagem-containerrrrr img {
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+    margin-top: 30px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0px 0px 9px 1px rgb(253, 253, 253);
+}
+
+.imagem-containerrrrr img:hover {
+    transform: scale(1.2);
+    box-shadow: 0px 0px 9px 1px rgb(255, 255, 255);
+}
+
+
+/*  6R  */
+
+
+.imagem-containerrrrrr {
+    padding: 20px; /* Adiciona espaço ao redor sem afetar a imagem */
+}
+
+.imagem-containerrrrrr img {
+    width: 200px;
+    height: 250px;
+    border-radius: 12px;
+    margin-top: 30px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0px 0px 9px 1px rgb(253, 253, 253);
+}
+
+.imagem-containerrrrrr img:hover {
+    transform: scale(1.2);
+    box-shadow: 0px 0px 9px 1px rgb(233, 0, 124);
+}
+
+
+
+
